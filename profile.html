@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My profile — JustGrow</title><link rel="stylesheet" href="css/style.css"></head>
+<body class="app-page">
+  <aside class="sidebar"><a class="brand" href="dashboard.html"><span class="brand-mark">J</span> JustGrow</a><div class="side-label">WORKSPACE</div><a class="side-link" href="dashboard.html"><span>⌂</span> Home feed</a><a class="side-link active" href="profile.html"><span>◎</span> My profile</a><div class="sidebar-bottom"><button class="side-link" data-theme-toggle><span>◐</span> Toggle theme</button><button class="side-link" id="logout-button"><span>↪</span> Log out</button></div></aside>
+  <main class="app-main"><header class="app-header"><div><span class="eyebrow">YOUR ACCOUNT</span><h1>My profile</h1></div></header>
+    <section class="profile-card"><div class="profile-avatar" id="profile-avatar">J</div><div><h2 id="profile-title">Your profile</h2><p id="profile-email" class="muted"></p><span class="pill" id="role-pill">Member</span></div></section>
+    <section class="settings-card"><h2>Profile details</h2><p class="muted">Keep your public community identity up to date.</p>
+      <form id="profile-form" class="form-stack">
+        <label>Display name<input name="display_name" required maxlength="50"></label>
+        <label>Username<input name="username" required minlength="3" maxlength="20" pattern="[A-Za-z0-9_]+"></label>
+        <label>Short bio<textarea name="bio" rows="4" maxlength="240" placeholder="Tell the community what you create…"></textarea></label>
+        <label>Avatar image URL <span class="muted">(optional)</span><input name="avatar_url" type="url" placeholder="https://example.com/photo.jpg"></label>
+        <button class="btn btn-primary" type="submit">Save profile</button><p id="profile-message" class="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <script type="module" src="js/profile.js"></script><script type="module" src="js/theme.js"></script>
+</body></html>

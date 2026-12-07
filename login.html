@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Log in — JustGrow</title><link rel="stylesheet" href="css/style.css"></head>
+<body class="auth-page">
+  <header class="topbar container"><a class="brand" href="index.html"><span class="brand-mark">J</span> JustGrow</a><button class="icon-btn" data-theme-toggle aria-label="Toggle theme">◐</button></header>
+  <main class="auth-wrap">
+    <section class="auth-card">
+      <div class="auth-heading"><span class="eyebrow">WELCOME BACK</span><h1>Good to see you.</h1><p>Log in to continue to your community.</p></div>
+      <form id="login-form" class="form-stack">
+        <label>Email address<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
+        <label>Password<input type="password" name="password" autocomplete="current-password" placeholder="Enter your password" required minlength="6"></label>
+        <button class="btn btn-primary btn-full" type="submit">Log in <span>→</span></button>
+        <p class="form-message" id="form-message" role="status"></p>
+      </form>
+      <p class="auth-switch">New to JustGrow? <a href="signup.html">Create an account</a></p>
+      <a class="back-link" href="index.html">← Back to home</a>
+    </section>
+  </main>
+  <script type="module" src="js/auth.js"></script><script type="module" src="js/theme.js"></script>
+</body></html>

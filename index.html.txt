@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10182d">
+  <title>JustGrow — Grow together</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="landing-page">
+  <header class="topbar container">
+    <a class="brand" href="index.html"><span class="brand-mark">J</span> JustGrow</a>
+    <div class="top-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">◐</button>
+      <a class="btn btn-ghost" href="login.html">Log in</a>
+      <a class="btn btn-primary" href="signup.html">Join JustGrow</a>
+    </div>
+  </header>
+  <main class="hero container">
+    <div class="hero-copy">
+      <span class="eyebrow">A COMMUNITY FOR CREATORS</span>
+      <h1>Share your work.<br><span class="gradient-text">Grow together.</span></h1>
+      <p class="lead">Discover creators, share your channels and projects, and connect with a community that supports genuine growth.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-large" href="signup.html">Create your free account <span>→</span></a>
+        <a class="text-link" href="login.html">Already a member? Log in</a>
+      </div>
+      <div class="trust-note"><span class="status-dot"></span> A public community built around genuine discovery</div>
+    </div>
+    <div class="hero-art" aria-label="JustGrow community preview">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="float-card card-a"><span class="mini-icon purple">✦</span><div><b>Discover</b><small>Find new creators</small></div></div>
+      <div class="float-card card-b"><span class="mini-icon blue">↗</span><div><b>Share</b><small>Show what you make</small></div></div>
+      <div class="hero-core"><span class="core-symbol">J</span><b>JustGrow</b><small>Creators community</small></div>
+      <div class="float-card card-c"><span class="mini-icon green">♥</span><div><b>Support</b><small>Keep it genuine</small></div></div>
+    </div>
+  </main>
+  <section class="feature-strip container">
+    <article><span>01</span><b>Share your links</b><p>Bring your channels and creative work together.</p></article>
+    <article><span>02</span><b>Meet creators</b><p>Explore public profiles and discover new ideas.</p></article>
+    <article><span>03</span><b>Grow together</b><p>Build real connections through useful feedback.</p></article>
+  </section>
+  <footer class="site-footer container">© <span data-year></span> JustGrow. Built for genuine community growth.</footer>
+  <script type="module" src="js/theme.js"></script>
+</body>
+</html>
