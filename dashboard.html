@@ -1,5 +1,9 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard — JustGrow</title><link rel="stylesheet" href="css/style.css"></head>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Community — JustGrow</title><link rel="stylesheet" href="css/style.css">
+</head>
 <body class="app-page">
   <aside class="sidebar">
     <a class="brand" href="dashboard.html"><span class="brand-mark">J</span> JustGrow</a>
@@ -10,9 +14,26 @@
   </aside>
   <main class="app-main">
     <header class="app-header"><div><span class="eyebrow">YOUR COMMUNITY</span><h1>Home feed</h1></div><div class="user-chip"><span class="avatar" id="avatar-initial">J</span><span id="header-name">Loading…</span></div></header>
-    <section class="welcome-panel"><div><span class="eyebrow">WELCOME TO JUSTGROW</span><h2>Good things grow when shared.</h2><p>Discover what other members are creating and get ready to share your own work.</p></div><div class="welcome-mark">✦</div></section>
-    <section class="feed-heading"><div><h2>Community feed</h2><p>Public posts from all members will appear here.</p></div><span class="pill">All members</span></section>
-    <section class="empty-state"><div class="empty-icon">✧</div><h3>Your community starts here</h3><p>The feed is ready. Post creation and discovery tools are coming in Phase 2.</p><a class="btn btn-secondary" href="profile.html">Set up your profile</a></section>
+    <section class="welcome-panel"><div><span class="eyebrow">WELCOME TO JUSTGROW</span><h2>Good things grow when shared.</h2><p>Share your work, discover creators and help each other grow — one genuine connection at a time.</p></div><div class="welcome-mark">✦</div></section>
+
+    <section class="composer-card" id="create-post">
+      <div class="composer-title"><div><span class="eyebrow">SHARE SOMETHING</span><h2>Create a post</h2></div><span class="composer-spark">✧</span></div>
+      <form id="post-form" class="form-stack composer-form">
+        <label>Platform<select name="platform" required><option value="youtube">YouTube</option><option value="instagram">Instagram</option><option value="facebook">Facebook</option><option value="telegram">Telegram</option><option value="website">Website</option><option value="other">Other</option></select></label>
+        <label>Post title<input name="title" type="text" maxlength="120" placeholder="What are you sharing?" required></label>
+        <label>Link<input name="url" type="url" inputmode="url" placeholder="https://…" required></label>
+        <label>Description <span class="field-optional">(optional)</span><textarea name="description" rows="3" maxlength="500" placeholder="Tell the community a little about it…"></textarea></label>
+        <div class="composer-bottom"><p class="form-message" id="post-message" role="status"></p><button class="btn btn-primary" id="publish-button" type="submit">Publish post <span>→</span></button></div>
+      </form>
+    </section>
+
+    <section class="feed-heading"><div><h2>Discover community posts</h2><p>Search, react and join the conversation.</p></div><button class="btn btn-secondary btn-small" id="refresh-feed" type="button">↻ Refresh</button></section>
+    <section class="feed-tools" aria-label="Search and filter posts">
+      <label class="search-field"><span>⌕</span><input id="feed-search" type="search" placeholder="Search titles, descriptions or creators…" autocomplete="off"></label>
+      <select id="platform-filter" aria-label="Filter by platform"><option value="all">All platforms</option><option value="youtube">YouTube</option><option value="instagram">Instagram</option><option value="facebook">Facebook</option><option value="telegram">Telegram</option><option value="website">Website</option><option value="other">Other</option></select>
+    </section>
+    <p class="results-note" id="results-note" aria-live="polite"></p>
+    <section id="feed-list" class="feed-list" aria-live="polite"><div class="empty-state"><div class="empty-icon">◌</div><h3>Loading community posts…</h3><p>Fetching the latest shares from members.</p></div></section>
     <p class="app-footer">JustGrow · Share your work. Grow together.</p>
   </main>
   <script type="module" src="js/dashboard.js"></script><script type="module" src="js/theme.js"></script>
